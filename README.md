@@ -16,7 +16,7 @@ I build intelligent automation solutions and practical machine learning applicat
 ## About Me
 
 - **Current Role**: Software Development Engineer in Test (SDET) → AI/ML Engineer (transitioning)
-- **Company**: Cybage Software
+- **Company**: CitiusTech Healthcare Pvt Ltd
 - **Location**: India
 - **Experience**: 8+ years in quality assurance and test automation; actively developing ML/AI skills
 - **Education**: Technical background with focus on software engineering, machine learning fundamentals
